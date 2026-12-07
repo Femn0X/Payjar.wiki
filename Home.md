@@ -1,6 +1,4 @@
-Welcome to the Payjar wiki!
----
-
-|ass|ass2|
-| --- | --- |
-| --- | --- |
+```payjar
+public class main(@self){
+ println("a");
+}```
